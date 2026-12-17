@@ -33,7 +33,7 @@
   ],
   "devDependencies": {
     "typescript": "^7.0.2",
-    "vite": "^8.3.5",
+    "vite": "^8.4.4",
     "vite-plugin-ai-lambda": "^0.4.1"
   }
 }
